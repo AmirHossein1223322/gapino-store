@@ -1,0 +1,217 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Vazirmatn', sans-serif;
+  background: #f5f5f5;
+  color: #202020;
+}
+
+.header {
+  background: #171717;
+  color: white;
+  text-align: center;
+  padding: 24px;
+}
+
+.logo {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 5px;
+}
+
+.header p {
+  color: #bbb;
+  font-size: 13px;
+}
+
+main {
+  max-width: 650px;
+  margin: auto;
+  padding: 18px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #171717, #414141);
+  color: white;
+  padding: 35px 20px;
+  border-radius: 22px;
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.hero-label {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #ccc;
+}
+
+.hero h1 {
+  font-size: 25px;
+  margin: 15px 0;
+}
+
+.hero p {
+  font-size: 14px;
+  color: #ddd;
+  line-height: 2;
+}
+
+.hero-button {
+  display: inline-block;
+  background: white;
+  color: #171717;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  margin-top: 20px;
+  font-weight: 700;
+}
+
+.designer,
+.cart {
+  background: white;
+  border-radius: 20px;
+  padding: 22px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 25px #00000008;
+}
+
+h2 {
+  font-size: 21px;
+}
+
+.subtitle {
+  color: #888;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.preview-box {
+  height: 330px;
+  margin: 22px 0;
+  border-radius: 15px;
+  background: #eee;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.shirt-image {
+  position: absolute;
+  width: 90%;
+  height: 95%;
+  z-index: 1;
+}
+
+#preview {
+  display: none;
+  position: absolute;
+  width: 27%;
+  max-height: 100px;
+  object-fit: contain;
+  top: 43%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  mix-blend-mode: multiply;
+}
+
+#placeholder {
+  position: absolute;
+  top: 85%;
+  z-index: 3;
+  color: #777;
+  font-size: 12px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  font-size: 14px;
+  margin: 18px 0 8px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-family: inherit;
+  background: white;
+  font-size: 14px;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 11px;
+  background: #171717;
+  color: white;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  margin-top: 22px;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(.98);
+}
+
+#message {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+.cart-total {
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+  margin-top: 15px;
+}
+
+.cart-item {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  font-size: 13px;
+  line-height: 2;
+}
+
+footer {
+  background: #171717;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  line-height: 2.5;
+}
+
+footer p {
+  color: #aaa;
+  font-size: 12px;
+}
+
+@media (max-width: 400px) {
+  .hero h1 {
+    font-size: 21px;
+  }
+
+  .designer,
+  .cart {
+    padding: 16px;
+  }
+}

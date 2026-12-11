@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171717">
+  <title>Gapino | طراحی لباس اختصاصی</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">GAPINO</div>
+  <p>لباس تو، طرح تو!</p>
+</header>
+
+<main>
+  <section class="hero">
+    <span class="hero-label">DESIGN YOUR STYLE</span>
+    <h1>لباس اختصاصی خودت را بساز</h1>
+    <p>عکست را انتخاب کن و طرح خودت را روی لباس ببین.</p>
+    <a href="#designer" class="hero-button">شروع طراحی</a>
+  </section>
+
+  <section class="designer" id="designer">
+    <h2>طراحی لباس</h2>
+    <p class="subtitle">طرح موردعلاقه‌ات را روی تیشرت قرار بده.</p>
+
+    <div class="preview-box">
+      <svg viewBox="0 0 300 300" class="shirt-image">
+        <path id="shirtBody"
+          d="M95 35 L125 20 Q150 50 175 20 L205 35 L270 90 L235 145 L205 120 L205 275 L95 275 L95 120 L65 145 L30 90 Z"
+          fill="#ffffff"
+          stroke="#c8c8c8"
+          stroke-width="3"
+          stroke-linejoin="round"/>
+      </svg>
+
+      <img id="preview" alt="طرح انتخابی مشتری">
+      <span id="placeholder">عکس شما اینجا قرار می‌گیرد</span>
+    </div>
+
+    <label for="photo">۱. عکس خودت را انتخاب کن</label>
+    <input type="file" id="photo" accept="image/*">
+
+    <label for="color">۲. رنگ تیشرت</label>
+    <select id="color">
+      <option value="#ffffff">سفید</option>
+      <option value="#171717">مشکی</option>
+      <option value="#dce8f5">آبی روشن</option>
+      <option value="#f3d9dc">صورتی</option>
+      <option value="#d8d8d8">طوسی</option>
+    </select>
+
+    <label for="size">۳. سایز لباس</label>
+    <select id="size">
+      <option value="S">S</option>
+      <option value="M">M</option>
+      <option value="L">L</option>
+      <option value="XL">XL</option>
+      <option value="XXL">XXL</option>
+    </select>
+
+    <label for="quantity">۴. تعداد</label>
+    <input type="number" id="quantity" min="1" max="10" value="1">
+
+    <button id="order">افزودن به سبد خرید</button>
+    <p id="message"></p>
+  </section>
+
+  <section class="cart">
+    <h2>سبد خرید</h2>
+    <div id="cartItems">هنوز محصولی اضافه نشده است.</div>
+    <div class="cart-total">
+      تعداد سفارش: <strong id="cartCount">۰</strong>
+    </div>
+    <button id="checkout">ادامه سفارش</button>
+  </section>
+</main>
+
+<footer>
+  <h2>GAPINO</h2>
+  <p>لباس‌هایی با سلیقه خودت</p>
+  <p>© 2026 GAPINO</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
